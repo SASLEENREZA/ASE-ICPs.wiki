@@ -14,4 +14,4 @@ This ICP deals with creating an Android application in Android Studio by using t
 
 ![](https://github.com/SASLEENREZA/ASE-ICPs/blob/master/Screenshot%20(124).png)
 
-### The output picture showing the current location during the class.
+After successfully writing the code, the application is made to run in an android phone using USB debugging and the output picture showing the current location during the class.
