@@ -1,0 +1,1 @@
+Welcome the ICP-5 wiki!
