@@ -4,7 +4,7 @@ Welcome the ICP-5 wiki!
 ### ID : 22
 ### wiki : 
 
-### This ICP deals with creating an Android application in Android Studio. 
+### This ICP deals with creating an Android application in Android Studio by using the location services and Geocoder
 
 ### The manifest file 
 ![](https://github.com/SASLEENREZA/ASE-ICPs/blob/master/Screenshot%20(122).png)
@@ -13,3 +13,5 @@ Welcome the ICP-5 wiki!
 ![](https://github.com/SASLEENREZA/ASE-ICPs/blob/master/Screenshot%20(123).png)
 
 ![](https://github.com/SASLEENREZA/ASE-ICPs/blob/master/Screenshot%20(124).png)
+
+### The output picture showing the current location during the class.
