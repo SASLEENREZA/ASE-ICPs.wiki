@@ -15,3 +15,4 @@ This ICP deals with creating an Android application in Android Studio to show th
 ![](https://github.com/SASLEENREZA/ASE-ICPs/blob/master/Screenshot%20(124).png)
 
 After successfully writing the code, the application is made to run in an android phone using USB debugging and the output picture showing the current location during the class.
+![](https://github.com/SASLEENREZA/ASE-ICPs/blob/master/WhatsApp%20Image%202018-02-16%20at%2022.29.32.jpeg)
