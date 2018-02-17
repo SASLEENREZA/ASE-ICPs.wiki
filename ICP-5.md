@@ -2,7 +2,7 @@ Welcome the ICP-5 wiki!
 
 ### Partner name : Prathyusha Nomula
 ### ID : 22
-### wiki : 
+### wiki : https://github.com/Prathyushanomula/icp5/wiki
 
 This ICP deals with creating an Android application in Android Studio to show the current location of the user by using the location services and Geocoder by the marker on the map.
 
