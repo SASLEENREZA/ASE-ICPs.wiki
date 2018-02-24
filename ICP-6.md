@@ -1,0 +1,7 @@
+Welcome to the wiki page of ICP-6
+
+### Technical partner : Prathyusha Nomula
+### ID : 22
+### Wiki : 
+
+Login & Register Page in Ionic Framework 
