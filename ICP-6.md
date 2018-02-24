@@ -5,3 +5,5 @@ Welcome to the wiki page of ICP-6
 ### Wiki : 
 
 Login & Register Page in Ionic Framework 
+
+![](https://github.com/SASLEENREZA/ASE-ICPs/blob/master/login.PNG)
