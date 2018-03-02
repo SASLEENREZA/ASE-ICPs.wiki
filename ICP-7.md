@@ -1,5 +1,9 @@
 Welcome to the wiki of ICP-7!
 
+### Technical partner : Prathyusha Nomula
+### ID : 22
+### Wiki : 
+
 ### Steps to create an Ionic Application with Firebase Login and Storage
 
 Create an Ionic application with blank template
