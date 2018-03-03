@@ -2,7 +2,7 @@ Welcome to the wiki of ICP-7!
 
 ### Technical partner : Prathyusha Nomula
 ### ID : 22
-### Wiki : 
+### Wiki : https://github.com/Prathyushanomula/ICP7/wiki
 
 ### Steps to create an Ionic Application with Firebase Login and Storage
 
