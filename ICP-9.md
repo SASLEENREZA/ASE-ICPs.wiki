@@ -18,3 +18,9 @@ Create a mongo client to connect the mongo db using the url created
 Using the Mongo DB collections and database search the data from database. 
 Give the phone number as the search parameter in the find function to get the data from Mongo
 and print the details in console.
+
+![](https://github.com/SASLEENREZA/ASE-ICPs/blob/master/Documentation/Screenshot%20(140).png)
+
+![](https://github.com/SASLEENREZA/ASE-ICPs/blob/master/Documentation/Screenshot%20(141).png)
+
+![](https://github.com/SASLEENREZA/ASE-ICPs/blob/master/Documentation/Screenshot%20(142).png)
