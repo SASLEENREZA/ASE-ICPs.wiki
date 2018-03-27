@@ -29,5 +29,6 @@ we can run the application from the heroku by opening the application from the h
 
 ![](https://github.com/SASLEENREZA/ASE-ICPs/blob/master/Documentation/10%203.PNG)
 
-Output:
+Output
+
 ![](https://github.com/SASLEENREZA/ASE-ICPs/blob/master/Documentation/10%20output.PNG)
